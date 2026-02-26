@@ -1,0 +1,5 @@
+1|Phạm Văn B|Cha|1980
+1|A|Cha|Nam|09/11/1970||false|
+1|B|Cha|Nam|09/11/1972||false|
+1|C|Mẹ|Nữ|1981-10-10||false|
+2|Nguyễn Văn B - Cha|Con|Nam|2026-01-05|||true|||

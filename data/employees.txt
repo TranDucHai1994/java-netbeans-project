@@ -1,0 +1,2 @@
+1|A|B||1|1||||||||||Đang làm
+2|2|Nguyễn Văn B|1989-12-04|Nam|Việt Nam|024410972||123456|123456|0911222333|b@fpt.com|TP HCM|Độc thân|THPT|CNTT - Viễn Thông
